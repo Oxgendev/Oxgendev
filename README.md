@@ -22,6 +22,12 @@ Building production systems where performance, data integrity, and long-term arc
 <a href="mailto:brenfrank827@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <img src="https://img.shields.io/badge/Open%20to%20Work-Sweden%20%7C%20EU-2ea44f?style=for-the-badge" alt="Open to relocation" />
 
+| 🤖 **50+** | 🌐 **24+** | 📦 **13** |
+|:---:|:---:|:---:|
+| active bots | servers served | products live |
+
+<sub>Live OxChi numbers from oxchi.com, December 2026</sub>
+
 **[Product](#-featured-product)** · **[Tech stack](#-core-tech-stack)** · **[Projects](#-selected-projects)** · **[Impact](#-measurable-impact)** · **[Contact](#-contact)**
 
 </div>
@@ -39,9 +45,6 @@ I ship systems that stay reliable after launch — not demos that only look good
 - 🗄️ Data safety under real traffic and failure modes
 - 🧱 Latency reduction without unreadable code
 - ✨ TypeScript that other engineers can maintain months later
-
-**Looking for**  
-Backend / Full-Stack roles in **Sweden** or the **EU** — teams that care about ownership, quality, and measurable product impact.
 
 ---
 
@@ -70,7 +73,13 @@ Backend / Full-Stack roles in **Sweden** or the **EU** — teams that care about
   <img src="https://img.shields.io/badge/Discord.js-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord.js" />
 </p>
 
+<p align="center">
+  <a href="https://oxchi.com"><img src="https://oxchi.com/og-image.png" alt="OxChi logo" width="420" /></a>
+</p>
+
 Customers sign in with Discord, buy a package, and manage their bot from the dashboard. On the operator side, bot-manager brings PM2 processes up and down safely.
+
+#### 🏗️ Architecture
 
 ```mermaid
 flowchart LR
@@ -80,6 +89,31 @@ flowchart LR
   W -->|REST| M[bot-manager<br/>Windows · PM2]
   M --> B[Customer bots<br/>Discord.js]
   B <--> D[(MongoDB<br/>tickets · stats)]
+  classDef web fill:#0969da,stroke:#0969da,color:#ffffff
+  classDef bot fill:#5865f2,stroke:#5865f2,color:#ffffff
+  classDef data fill:#1a7f37,stroke:#1a7f37,color:#ffffff
+  class W web
+  class M,B bot
+  class P,R,D data
+```
+
+#### ▶️ What happens when a customer presses Start
+
+```mermaid
+sequenceDiagram
+  autonumber
+  actor C as Customer
+  participant W as Panel
+  participant Q as BullMQ queue
+  participant M as bot-manager
+  participant B as Bot process
+  C->>W: Press Start
+  W->>Q: Add job (one per bot)
+  Note over Q: A second click is refused<br/>while a job is running
+  Q->>M: REST call from the worker
+  M->>B: Start under PM2
+  M-->>W: Bot status
+  W-->>C: Live update over WebSocket
 ```
 
 | Area | Detail |
@@ -91,17 +125,38 @@ flowchart LR
 | 🤖 Bot types | Ticket · Guard · Team · FiveM · Legal / Shop bot templates |
 
 <details>
-<summary><b>🔍 Engineering details</b></summary>
+<summary><b>🤖 All 13 products</b></summary>
 
 <br/>
 
+| Product | What it does |
+|---------|--------------|
+| **[🛡️ Guard](https://oxchi.com/urunler/discord-guard-bot)** | Stops raids, restores deleted channels, takes backups |
+| **[🎫 Ticket](https://oxchi.com/urunler/discord-ticket-bot)** | Support tickets inside Discord |
+| **[🛒 Shop Ticket](https://oxchi.com/urunler/discord-shop-ticket-bot)** | Sales and order requests |
+| **[🔨 Moderation](https://oxchi.com/urunler/discord-moderasyon-bot)** | Ban, kick, mute and logging |
+| **[📝 Log](https://oxchi.com/urunler/discord-log-bot)** | Message, role and ban records |
+| **[🔊 Temp Voice](https://oxchi.com/urunler/discord-temp-voice-bot)** | Voice channels created on demand |
+| **[🎥 Streamer](https://oxchi.com/urunler/discord-yayinci-bot)** | Twitch, Kick and YouTube alerts |
+| **[👥 Team](https://oxchi.com/urunler/discord-ekip-bot)** | Applications and team management |
+| **[⏱️ Shift](https://oxchi.com/urunler/discord-legal-bot)** | Shift tracking with tickets |
+| **[🎮 FiveM](https://oxchi.com/urunler/fivem-discord-bot)** | Bot pack for roleplay servers |
+| **[🧱 Roblox](https://oxchi.com/urunler/roblox-discord-bot)** | Bot pack for Roblox communities |
+| **[🔫 CS2 Jailbreak](https://oxchi.com/urunler/cs2-jailbreak-discord-bot)** | Jailbreak, Guard and Ticket together |
+| **[🧩 Team Pack](https://oxchi.com/urunler/discord-ekip-paketi)** | Team and Guard together |
+
+<sub>Product pages are in Turkish.</sub>
+
+</details>
+
+#### 🔍 Engineering details
+
 - **No double starts:** each bot can have only one start / stop / restart job in the queue, so a double click can't launch it twice.
-- **Retries with backoff:** a failed control job is retried up to three times with growing delays.
+- **Retries with backoff:** a control job gets up to three attempts, with growing delays between them.
 - **Updates keep customer settings:** new bot versions replace the code and leave the customer's values in `config.json` alone.
 - **Heartbeat:** bot-manager reports to the site every two minutes, and admins are alerted when it goes quiet.
 - **Raid recovery:** the guard bot finds who deleted a channel through the audit log and restores it from a saved copy.
-
-</details>
+- **Image scams:** scam screenshots contain no text to filter, so each image is turned into a small fingerprint and compared with known scams. Resized or recompressed copies still match.
 
 ---
 
@@ -280,6 +335,11 @@ flowchart LR
 - Teams shipping real products to real users
 - Relocation to **Sweden** or elsewhere in the **EU**
 - Environments that value ownership, code quality, and measurable impact
+
+<p>
+  <a href="mailto:brenfrank827@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
+  <a href="https://www.linkedin.com/in/o%C4%9Fuzhan-salih-622744374/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+</p>
 
 ---
 
