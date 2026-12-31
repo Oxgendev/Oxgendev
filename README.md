@@ -2,31 +2,35 @@
   GitHub Profile README
   Repo : https://github.com/Oxgendev/Oxgendev
   File : README.md
+
+  Paste this entire file into Oxgendev/Oxgendev/README.md
 -->
 
 <div align="center">
 
 # 👋 Hi, I'm Oguzhan Salih
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&center=true&vCenter=true&width=720&height=45&lines=Full-Stack+Developer;TypeScript+%C2%B7+Node.js+%C2%B7+React+%C2%B7+Next.js;Backend+engineering+%26+database+architecture;Real-time+Discord+%26+FiveM+tooling&color=58A6FF" />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&center=true&vCenter=true&width=720&height=45&lines=Full-Stack+Developer;TypeScript+%C2%B7+Node.js+%C2%B7+React+%C2%B7+Next.js;Backend+engineering+%26+database+architecture;Real-time+Discord+%26+FiveM+tooling&color=0969DA" alt="Full-Stack Developer · TypeScript · Node.js · React · Next.js" />
-</picture>
+### Full-Stack Developer · TypeScript · Node.js · React · Next.js
 
 Building production systems where performance, data integrity, and long-term architecture actually matter.
 
 📍 Open to relocation — **Sweden / EU**
 
-<a href="https://oxchi.com"><img src="https://img.shields.io/badge/Product-OxChi-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="OxChi" /></a>
-<a href="https://www.linkedin.com/in/o%C4%9Fuzhan-salih-622744374/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="mailto:brenfrank827@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<br/>
+
+<a href="https://github.com/Oxgendev">
+  <img src="https://img.shields.io/github/followers/Oxgendev?label=Followers&style=for-the-badge&color=0969da" alt="GitHub Followers" />
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/o%C4%9Fuzhan-salih-622744374/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+&nbsp;
+<a href="https://oxchi.com">
+  <img src="https://img.shields.io/badge/Product-OxChi-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="OxChi" />
+</a>
+&nbsp;
 <img src="https://img.shields.io/badge/Open%20to%20Work-Sweden%20%7C%20EU-2ea44f?style=for-the-badge" alt="Open to relocation" />
-
-| 🤖 **50+** | 🌐 **24+** | 📦 **13** |
-|:---:|:---:|:---:|
-| active bots | servers served | products live |
-
-**[Product](#-featured-product)** · **[Tech stack](#-core-tech-stack)** · **[Projects](#-selected-projects)** · **[Impact](#-measurable-impact)** · **[Contact](#-contact)**
 
 </div>
 
@@ -63,10 +67,13 @@ Backend / Full-Stack roles in **Sweden** or the **EU** — teams that care about
 
 ## 🌟 Featured Product
 
-### [OxChi](https://oxchi.com) — Discord Bot Commerce & Ops Platform
+### OxChi — Discord Bot Commerce & Ops Platform
 
 <p>
-  <img src="https://img.shields.io/badge/Live-oxchi.com-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="OxChi Live" />
+  <a href="https://oxchi.com">
+    <img src="https://img.shields.io/badge/Live-oxchi.com-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="OxChi Live" />
+  </a>
+  &nbsp;
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
@@ -74,151 +81,185 @@ Backend / Full-Stack roles in **Sweden** or the **EU** — teams that care about
   <img src="https://img.shields.io/badge/Discord.js-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord.js" />
 </p>
 
-Customers sign in with Discord, buy a package, and manage their bot from the dashboard. On the operator side, bot-manager brings PM2 processes up and down safely.
+Discord bot sales panel + runtime management.
 
-```mermaid
-flowchart LR
-  C([Customer]) --> W[Next.js panel<br/>OAuth · billing · RBAC]
-  W <--> P[(PostgreSQL<br/>users · bots · orders)]
-  W <--> R[(Redis<br/>BullMQ · pub/sub)]
-  W -->|REST| M[bot-manager<br/>Windows · PM2]
-  M --> B[Customer bots<br/>Discord.js]
-  B <--> D[(MongoDB<br/>tickets · stats)]
-  classDef web fill:#0969da,stroke:#0969da,color:#ffffff
-  classDef bot fill:#5865f2,stroke:#5865f2,color:#ffffff
-  classDef data fill:#1a7f37,stroke:#1a7f37,color:#ffffff
-  class W web
-  class M,B bot
-  class P,R,D data
-```
+End-to-end platform: customers sign in with Discord, purchase packages, and manage bots from the dashboard; on the operator side, bot-manager brings PM2 processes up and down safely.
 
 | Area | Detail |
 |------|--------|
-| 🔐 Auth | Discord OAuth, session cookies, ban / RBAC gates |
-| 💳 Commerce | Balances, packages, Shopier payment returns |
-| ⚙️ Runtime | BullMQ queues, Redis pub/sub, live CPU / RAM / log WebSocket |
-| 🗄️ Data | PostgreSQL (users, bots, orders) + MongoDB (ticket stats / transcripts meta) |
-| 🤖 Bot types | Ticket · Guard · Team · FiveM · Legal / Shop bot templates |
-
-<details>
-<summary><b>🔍 Engineering details</b></summary>
-
-<br/>
-
-- **No double starts:** each bot can have only one start / stop / restart job in the queue, so a double click can't launch it twice.
-- **Retries with backoff:** a control job gets up to three attempts, with growing delays between them.
-- **Updates keep customer settings:** new bot versions replace the code and leave the customer's values in `config.json` alone.
-- **Heartbeat:** bot-manager reports to the site every two minutes, and admins are alerted when it goes quiet.
-- **Raid recovery:** the guard bot finds who deleted a channel through the audit log and restores it from a saved copy.
-
-</details>
+| Auth | Discord OAuth, session cookies, ban / RBAC gates |
+| Commerce | Balances, packages, Shopier payment returns |
+| Runtime | BullMQ queues, Redis pub/sub, live CPU/RAM/log WebSocket |
+| Data | PostgreSQL (users, bots, orders) + MongoDB (ticket stats / transcripts meta) |
+| Bot types | Ticket · Guard · Team · FiveM · Legal / Shop bot templates |
 
 ---
 
 ## 🧰 Core Tech Stack
 
+### 💻 Programming Languages
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=ts,js,python,lua,cpp,c" alt="Languages" />
+</p>
+
+- Strong foundation in **algorithms & data structures**
+- Time & space complexity awareness
+- Clean and readable problem-solving style
+
+### 🎨 Frontend
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,html,css,jquery" alt="Frontend" />
+</p>
+
+- React
+- Next.js (App Router, SSR, API Routes)
+- Vue
+- HTML5 / CSS3
+- jQuery
+
+### 🔧 Backend & Realtime
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Discord.js-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord.js" />
+  <img src="https://img.shields.io/badge/BullMQ-000000?style=for-the-badge&logo=bullmq&logoColor=white" alt="BullMQ" />
+  <img src="https://img.shields.io/badge/WebSocket-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="WebSocket" />
+</p>
+
+- REST API design
+- Authentication & authorization (RBAC, sessions, OAuth)
+- Real-time & event-driven systems
+- Job queues with safe retries
+
+### 🗄️ Databases & Cache
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis" alt="Databases" />
+</p>
+
+- PostgreSQL (primary)
+- MySQL
+- MongoDB
+- Redis
+- pgAdmin for database management
+
+### 🧩 ORM / Query Layer
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
+  <img src="https://img.shields.io/badge/Knex.js-E34F26?style=for-the-badge" alt="Knex.js" />
+  <img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" alt="Mongoose" />
+</p>
+
+### ⚙️ DevOps · OS · Tooling
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=ubuntu,linux,bash,git,github,docker,githubactions" alt="DevOps" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/PM2-2B037A?style=for-the-badge&logo=pm2&logoColor=white" alt="PM2" />
+</p>
+
 | Area | Tools |
-|:-----|:------|
-| 💻 **Languages** | <picture>  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,python,lua,cpp,c&theme=dark" />  <img src="https://skillicons.dev/icons?i=ts,js,python,lua,cpp,c&theme=light" alt="ts, js, python, lua, cpp, c" /></picture> |
-| 🎨 **Frontend** | <picture>  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,vue,html,css,jquery&theme=dark" />  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vue,html,css,jquery&theme=light" alt="react, nextjs, tailwind, vue, html, css, jquery" /></picture> |
-| 🔧 **Backend** | <picture>  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,discordjs&theme=dark" />  <img src="https://skillicons.dev/icons?i=nodejs,express,discordjs&theme=light" alt="nodejs, express, discordjs" /></picture> |
-| 🗄️ **Databases & cache** | <picture>  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&theme=dark" />  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&theme=light" alt="postgres, mysql, mongodb, redis" /></picture> |
-| ⚙️ **DevOps & OS** | <picture>  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,githubactions,cloudflare,ubuntu,linux,bash,git,github&theme=dark" />  <img src="https://skillicons.dev/icons?i=docker,githubactions,cloudflare,ubuntu,linux,bash,git,github&theme=light" alt="docker, githubactions, cloudflare, ubuntu, linux, bash, git, github" /></picture> |
-
-**Also:** <img src="https://img.shields.io/badge/Drizzle-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black" alt="Drizzle" /> <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" /> <img src="https://img.shields.io/badge/Knex.js-E34F26?style=for-the-badge" alt="Knex.js" /> <img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" alt="Mongoose" /> <img src="https://img.shields.io/badge/BullMQ-B91C1C?style=for-the-badge" alt="BullMQ" /> <img src="https://img.shields.io/badge/WebSocket-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="WebSocket" /> <img src="https://img.shields.io/badge/PM2-2B037A?style=for-the-badge&logo=pm2&logoColor=white" alt="PM2" />
-
-<details>
-<summary><b>📋 What I do with them</b></summary>
-
-<br/>
-
-| Area | Detail |
 |------|--------|
-| Foundations | Algorithms & data structures, time & space complexity, clean and readable problem solving |
-| Frontend | Next.js App Router, SSR, API Routes |
-| Backend | REST API design, authentication & authorization (RBAC, sessions, OAuth) |
-| Realtime | Event-driven systems, WebSocket, job queues with safe retries |
-| Databases | PostgreSQL first, with MySQL, MongoDB and Redis; pgAdmin for management |
-
-</details>
+| OS | Ubuntu / Linux |
+| Terminal | Bash |
+| Version Control | Git / GitHub |
+| CI/CD | GitHub Actions |
+| Containers | Docker |
+| Process Manager | PM2 |
 
 ---
 
 ## 📦 Selected Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🖥️ Admin Dashboard
+### 1. 🖥️ Admin Dashboard
 **SSR dashboard for metrics, roles & operations**
 
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<a href="https://github.com/Oxgendev/nextjs-dashboard">
+  <img src="https://img.shields.io/badge/Repo-nextjs--dashboard-181717?style=for-the-badge&logo=github" alt="Repo" />
+</a>
+&nbsp;
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 
 - Next.js App Router + TypeScript
 - Role-based access patterns
 - Maintainable UI architecture for real admin workflows
 
-**[View repo →](https://github.com/Oxgendev/nextjs-dashboard)**
+**Repo:** [Oxgendev/nextjs-dashboard](https://github.com/Oxgendev/nextjs-dashboard)
 
-</td>
-<td width="50%" valign="top">
+---
 
-### 🗄️ Database Migrations
+### 2. 🗄️ Database Migrations
 **Practical migration patterns for evolving schemas**
 
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+<a href="https://github.com/Oxgendev/db-migrations-examples">
+  <img src="https://img.shields.io/badge/Repo-db--migrations--examples-181717?style=for-the-badge&logo=github" alt="Repo" />
+</a>
+&nbsp;
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+<img src="https://img.shields.io/badge/Knex.js-E34F26?style=for-the-badge" alt="Knex.js" />
+<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
 
 - Safe schema evolution examples
 - Patterns usable with Knex / Prisma-style workflows
 - Focus on real release safety, not toy scripts
 
-**[View repo →](https://github.com/Oxgendev/db-migrations-examples)**
+**Repo:** [Oxgendev/db-migrations-examples](https://github.com/Oxgendev/db-migrations-examples)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+---
 
-### 🎮 FiveM API
+### 3. 🎮 FiveM API
 **TypeScript API layer for FiveM-related services**
 
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<a href="https://github.com/Oxgendev/fivem-api">
+  <img src="https://img.shields.io/badge/Repo-fivem--api-181717?style=for-the-badge&logo=github" alt="Repo" />
+</a>
+&nbsp;
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/REST-02569B?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST" />
 
 - REST / service boundaries for game-server tooling
 - Typed contracts between dashboard, bots, and runtime
 
-**[View repo →](https://github.com/Oxgendev/fivem-api)**
+**Repo:** [Oxgendev/fivem-api](https://github.com/Oxgendev/fivem-api)
 
-</td>
-<td width="50%" valign="top">
+---
 
-### ⚡ FiveM Lua
+### 4. ⚡ FiveM Lua
 **Performance-sensitive Lua scripts for real-time game servers**
 
-<img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" alt="Lua" /> <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+<a href="https://github.com/Oxgendev/fivem-lua">
+  <img src="https://img.shields.io/badge/Repo-fivem--lua-181717?style=for-the-badge&logo=github" alt="Repo" />
+</a>
+&nbsp;
+<img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" alt="Lua" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
 
 - Client–server validation
 - State sync under load
 - Tick / latency aware scripting
 
-**[View repo →](https://github.com/Oxgendev/fivem-lua)**
-
-</td>
-</tr>
-</table>
+**Repo:** [Oxgendev/fivem-lua](https://github.com/Oxgendev/fivem-lua)
 
 ---
 
 ## 📈 Measurable Impact
 
-<div align="center">
-
-| ⚡ Server tick | 🚀 API latency (p95) | 🗄️ Database load | 🔄 Releases |
-|:---:|:---:|:---:|:---:|
-| **6.8ms → 3.1ms** | **120ms → 70ms** | **~30–35% less** | **Zero data loss** |
-
-</div>
+| Area | Result |
+|------|--------|
+| ⚡ Server tick optimization | **6.8ms → 3.1ms** |
+| 🚀 API latency (p95) | **120ms → 70ms** |
+| 🗄️ Database load | **~30–35% reduction** |
+| 🔄 Releases | **Zero data loss** across shipped updates |
 
 ---
 
@@ -226,59 +267,42 @@ flowchart LR
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=Oxgendev&show_icons=true&hide_border=true&cache_seconds=86400&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" />
-  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Oxgendev&show_icons=true&hide_border=true&cache_seconds=86400" alt="GitHub Stats" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Oxgendev&layout=compact&langs_count=8&hide_border=true&cache_seconds=86400&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" />
-  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Oxgendev&layout=compact&langs_count=8&hide_border=true&cache_seconds=86400" alt="Top Languages" />
-</picture>
-
-<details>
-<summary><b>Streak & contribution graph</b></summary>
+<!--
+  Official github-readme-stats.vercel.app is often rate-limited (503 / Error Fetching Resource).
+  Using a public mirror + long cache. For private stats, deploy your own instance with a PAT.
+-->
+<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Oxgendev&show_icons=true&theme=radical&hide_border=true&cache_seconds=86400" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Oxgendev&layout=compact&theme=radical&hide_border=true&langs_count=8&cache_seconds=86400" alt="Top Languages" />
 
 <br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Oxgendev&hide_border=true&theme=github-dark-blue" />
-  <img src="https://streak-stats.demolab.com/?user=Oxgendev&hide_border=true&theme=default" alt="GitHub Streak" />
-</picture>
+<img src="https://streak-stats.demolab.com/?user=Oxgendev&theme=radical&hide_border=true" alt="GitHub Streak" />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Oxgendev&hide_border=true&area=true&theme=github-compact" />
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Oxgendev&hide_border=true&area=true&theme=github-light" alt="Contribution Graph" />
-</picture>
+<br/>
 
-</details>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Oxgendev&theme=react-dark&hide_border=true&area=true" alt="Contribution Graph" width="100%" />
 
 </div>
 
 ---
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
 ## 🧱 Domain Experience
+
+```text
+┌─────────────────┐     ┌──────────────────┐     ┌─────────────────┐
+│  Web Platforms  │────▶│  Bot / Realtime  │────▶│  Game Servers   │
+│  Next.js panels │     │  Discord.js      │     │  FiveM Lua/API  │
+│  Billing / RBAC │     │  WS + queues     │     │  Tick & sync    │
+└─────────────────┘     └──────────────────┘     └─────────────────┘
+              │                    │                      │
+              └──────────── PostgreSQL · Redis · MongoDB ─┘
+```
 
 - **SaaS-style commerce panels** — auth, roles, payments, customer self-serve
 - **Ops tooling** — process managers, live metrics, safe restarts
 - **Realtime / game-adjacent systems** — validation, sync, latency budgets
 
-</td>
-<td width="50%" valign="top">
-
-## 🔭 What I'm Exploring
-
-- Deeper **PostgreSQL** performance (indexes, EXPLAIN, connection pooling)
-- **Queue / worker** patterns at scale (BullMQ, idempotency, retries)
-- Cleaner **multi-tenant** bot/platform isolation
-- Stronger **observability** (structured logs, health checks, heartbeats)
-
-</td>
-</tr>
-</table>
+---
 
 ## 🧭 How I Work
 
@@ -289,6 +313,15 @@ flowchart LR
 | CI quality gates | Catch issues before merge |
 | Semantic versioning | Predictable releases |
 | Prefer boring, reliable solutions | Clever code ages badly |
+
+---
+
+## 🔭 What I'm Exploring
+
+- Deeper **PostgreSQL** performance (indexes, EXPLAIN, connection pooling)
+- **Queue / worker** patterns at scale (BullMQ, idempotency, retries)
+- Cleaner **multi-tenant** bot/platform isolation
+- Stronger **observability** (structured logs, health checks, heartbeats)
 
 ---
 
@@ -303,7 +336,27 @@ flowchart LR
 
 ## 📫 Contact
 
-| Where | Link |
+<p align="left">
+  <a href="https://oxchi.com">
+    <img src="https://img.shields.io/badge/Product-oxchi.com-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="OxChi" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Oxgendev">
+    <img src="https://img.shields.io/badge/GitHub-Oxgendev-181717?style=for-the-badge&logo=github" alt="GitHub" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/o%C4%9Fuzhan-salih-622744374/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="mailto:brenfrank827@gmail.com">
+    <img src="https://img.shields.io/badge/Email-brenfrank827%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Discord-oxgendev-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+</p>
+
+| | |
 |---|---|
 | 🌐 Product | [oxchi.com](https://oxchi.com) |
 | 🐙 GitHub | [github.com/Oxgendev](https://github.com/Oxgendev) |
@@ -315,6 +368,18 @@ flowchart LR
 
 <div align="center">
 
-<sub>Thanks for stopping by — always happy to talk about backend systems, databases, Discord platforms, or building products that scale.</sub>
+### Quick links
+
+[OxChi](https://oxchi.com) ·
+[nextjs-dashboard](https://github.com/Oxgendev/nextjs-dashboard) ·
+[db-migrations-examples](https://github.com/Oxgendev/db-migrations-examples) ·
+[fivem-api](https://github.com/Oxgendev/fivem-api) ·
+[fivem-lua](https://github.com/Oxgendev/fivem-lua)
+
+<br/>
+
+<sub>
+Thanks for stopping by — always happy to talk about backend systems, databases, Discord platforms, or building products that scale.
+</sub>
 
 </div>
